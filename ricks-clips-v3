@@ -69,7 +69,6 @@ Follow these requirements strictly:
 - Exclude occasions happening within the next 6 days.
 - Consider eligible upcoming occasions within the next 7–60 days.
 - Prioritize occasions happening 7–30 days from today.
-- Include the exact date and year.
 - Calculate the number of days remaining accurately.
 - Never present past occasions as upcoming events.
 - Do not use an occasion occurring less than 7 full days away as an upcoming topic.
